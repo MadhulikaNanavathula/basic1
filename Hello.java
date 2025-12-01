@@ -1,5 +1,6 @@
-public class Hello {
+public class HelloWorld {
     public static void main(String[] args) {
-        System.out.println("Hello, DevOps Pipeline Running Successfully!");
+        System.out.println("Hello, World!");
+        System.out.println("Hello, Jenkinsss!");
     }
 }
